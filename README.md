@@ -12,7 +12,9 @@ IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao 
 <!-- Três a cinco frases para quem nunca ouviu falar do seu sistema. Qual é o problema, para quem, e o que o sistema faz a respeito.
      Escreva depois de terminar a 4.1. É um resumo dela, com as suas palavras. -->
 
-_Escreva aqui a apresentação do projeto._
+## Apresentação do projeto
+
+A gestão manual ou descentralizada de produtos, clientes, estoque e vendas em lojas de instrumentos musicais dificulta o acompanhamento diário do negócio e aumenta o risco de falhas de controle. Logo, O sistema **MusicTech** foi pensado para o responsável pela loja (Otávio) e sua equipe organizarem a rotina comercial de forma simples e centralizada. Por meio de uma aplicação web, a plataforma permite cadastrar instrumentos e clientes, acompanhar a disponibilidade em estoque e registrar vendas com clareza, assim, o atendimento ganha agilidade e o controle operacional da loja fica mais confiável.
 
 ## Documento do projeto
 
