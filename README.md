@@ -39,7 +39,11 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 
 ## Demonstração
 
-> 🔒 Preenchida na Aula 29, junto com a seção 4.2.7. Aqui entra a imagem da tela principal do protótipo.
+![Tela 1 – Gerenciar instrumentos musicais](prototipos/tela-1.png)
+
+![Tela 2 – Instrumento registrado](prototipos/tela-2.png)
+
+![Tela 3 – Registrar venda](prototipos/tela-3.png)
 
 ## Como este repositório funciona
 
