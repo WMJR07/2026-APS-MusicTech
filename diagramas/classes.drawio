@@ -41,7 +41,7 @@
           <mxGeometry height="34" width="240" y="80" as="geometry" />
         </mxCell>
         <mxCell id="class-instrumento" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Instrumento" vertex="1">
-          <mxGeometry height="202" width="270" x="40" y="260" as="geometry" />
+          <mxGeometry height="222" width="270" x="40" y="260" as="geometry" />
         </mxCell>
         <mxCell id="attr-instrumento" parent="class-instrumento" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nome: String&#xa;- tipo: String&#xa;- marca: String&#xa;- modelo: String&#xa;- preco: float&#xa;- quantidadeEstoque: int" vertex="1">
           <mxGeometry height="104" width="270" y="28" as="geometry" />
@@ -49,8 +49,8 @@
         <mxCell id="sep-instrumento" parent="class-instrumento" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
           <mxGeometry height="8" width="270" y="132" as="geometry" />
         </mxCell>
-        <mxCell id="op-instrumento" parent="class-instrumento" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ validarDados(): boolean&#xa;+ atualizarEstoque(qtd: int): void&#xa;+ temEstoque(qtd: int): boolean" vertex="1">
-          <mxGeometry height="62" width="270" y="140" as="geometry" />
+        <mxCell id="op-instrumento" parent="class-instrumento" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ validarDados(): boolean&#xa;+ registrarInstrumento(): void&#xa;+ atualizarEstoque(qtd: int): void&#xa;+ temEstoque(qtd: int): boolean" vertex="1">
+          <mxGeometry height="82" width="270" y="140" as="geometry" />
         </mxCell>
         <mxCell id="rel-cliente-venda" edge="1" parent="1" source="class-cliente" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.45;entryDx=0;entryDy=0;" target="class-venda" value="realiza">
           <mxGeometry relative="1" y="12" as="geometry">
