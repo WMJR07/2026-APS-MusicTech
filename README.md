@@ -35,6 +35,18 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 | 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ✅ |
 | 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ✅ |
 
+## Uso de Inteligência Artificial
+
+Este trabalho usou ferramentas de inteligência artificial generativa, como descrito abaixo.
+
+| Ferramenta | Parte do trabalho | Como foi usada |
+|---|---|---|
+| Gemini (Google) | Seções 3.1 Abordagem de Desenvolvimento e 4.1 Descrição do Projeto | Revisão da redação de textos escritos pelo autor |
+| Gemini (Google) | Seções 4.2.1 a 4.2.7 | Geração dos textos das seções |
+| Gemini (Google) | Diagramas em `diagramas/` (casos de uso, classes, sequência, atividade e banco de dados) | Geração do XML dos diagramas `.drawio` |
+| Gemini (Google) | Protótipo em `prototipos/` (tela-1, tela-2 e tela-3) | Geração das telas |
+| Claude (Anthropic) | Correções da Parcial 2 e da Entrega final | Orientação sobre os pontos apontados na avaliação do professor e conferência das alterações |
+
 ## Tecnologias
 
 > 🔒 Preenchida na Aula 30, junto com a seção 3.2. Aqui entra um resumo das ferramentas com que o sistema seria construído.
